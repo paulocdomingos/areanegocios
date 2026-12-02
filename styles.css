@@ -34,13 +34,13 @@ footer{padding:26px 5vw;display:flex;justify-content:space-between;color:#71807a
   padding:15px 20px;
   border:none;
   border-radius:8px;
-  background:rgba(255,255,255,.07);
+  background:transparent;
   color:#fff;
   text-decoration:none;
   transition:.2s ease;
 }
 .contact-button:hover{
-  background:var(--cyan);
+  background:rgba(255,255,255,.04);
   color:#fff;
   transform:translateY(-2px);
 }
